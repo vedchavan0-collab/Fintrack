@@ -119,6 +119,26 @@ Frontend runs on:
 
 Computer Engineering Student | Aspiring Software Developer
 
+## Screenshots
+
+### Dashboard
+![Dashboard Light](screenshots/dashboard-light.png.png)
+
+![Dashboard Dark](screenshots/dashboard-dark.png.png)
+
+### Transactions
+![Transactions Light](screenshots/transactions-light.png.png)
+
+![Transactions Dark](screenshots/transactions-dark.png.png)
+
+### Analytics
+![Analytics Light](screenshots/analytics-light.png.png)
+
+![Analytics Dark](screenshots/analytics-dark.png.png)
+
+### Login
+![Login](screenshots/login.png.png)
+
 ## Repository
 
 [GitHub – FinTrack](https://github.com/vedchavan0-collab/Fintrack)
