@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* FinTrack sidebar scrollbar */
+aside nav {
+  scrollbar-width: thin;
+  scrollbar-color: #64748b #172554;
+}
+
+/* Chrome, Edge and other WebKit browsers */
+aside nav::-webkit-scrollbar {
+  width: 6px;
+}
+
+aside nav::-webkit-scrollbar-track {
+  background: #172554;
+}
+
+aside nav::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 10px;
+}
+
+aside nav::-webkit-scrollbar-thumb:hover {
+  background: #7566D9;
+}
